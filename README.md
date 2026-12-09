@@ -1,11 +1,19 @@
-<div align="center">
+# Rasim Shop — Твой стиль (Telegram Mini App)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Официальный сайт и Telegram Mini App для магазина **Rasim Shop** (`@muham7827`, ТК «Садовод», 24 линия, павильон 42) — **полностью на чистом HTML, CSS и JavaScript в одном файле `index.html`**.
 
-  <h1>Built with AI Studio</h2>
+Не требует сборки, Node.js или установки зависимостей — можно загрузить напрямую на **GitHub Pages**!
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Загрузка на GitHub Pages за 1 минуту
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. Создайте репозиторий на GitHub и загрузите в него файл **`index.html`** (или весь проект).
+2. Откройте в репозитории **Settings → Pages**.
+3. В разделе **Build and deployment → Source** выберите **Deploy from a branch**, ветка **`main`**, папка **`/ (root)`** и нажмите **Save**.
+4. Через 30 секунд GitHub выдаст готовую HTTPS-ссылку вида `https://ваш-логин.github.io/ваш-репозиторий/` — её можно сразу вставить в `@BotFather` как Mini App.
 
-</div>
+## Возможности
+
+- Автоматическая синхронизация товаров, цен (розница и опт), размеров и новостей из канала `t.me/muham7827`.
+- Автоматическое переключение дневной и ночной темы под устройство и Telegram.
+- Разделение товаров («Витрина») и отзывов/объявлений («Новости»).
+- Умный подбор размера по параметрам, сравнение до 3 моделей, калькулятор оптовой маржи и корзина с отправкой заказа в Telegram `@Rasim2778` и WhatsApp.

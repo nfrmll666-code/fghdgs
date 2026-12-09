@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: contain;
+    background-color: #f4f1ea;
+    color: #181512;
+  }
+
+  html.dark body {
+    background-color: #0d0c0b;
+    color: #f5f2eb;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+@keyframes silkDriftPrimary {
+  0% {
+    transform: translate3d(-6%, -4%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(8%, 6%, 0) scale(1.06);
+  }
+  100% {
+    transform: translate3d(-6%, -4%, 0) scale(1);
+  }
+}
+
+@keyframes silkDriftSecondary {
+  0% {
+    transform: translate3d(6%, 5%, 0) scale(1.03);
+  }
+  50% {
+    transform: translate3d(-7%, -6%, 0) scale(0.97);
+  }
+  100% {
+    transform: translate3d(6%, 5%, 0) scale(1.03);
+  }
+}
+
+@keyframes poloSheen {
+  0% {
+    transform: translate3d(-130%, 0, 0) skewX(-18deg);
+  }
+  100% {
+    transform: translate3d(230%, 0, 0) skewX(-18deg);
+  }
+}
+
+@keyframes shimmerPulse {
+  0% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0.45;
+  }
+}
+
+.animate-silk-a {
+  animation: silkDriftPrimary 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-silk-b {
+  animation: silkDriftSecondary 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-polo-sheen {
+  animation: poloSheen 4.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  will-change: transform;
+}
+
+.animate-skeleton {
+  animation: shimmerPulse 1.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-silk-a,
+  .animate-silk-b,
+  .animate-polo-sheen,
+  .animate-skeleton {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Rasim Shop — Telegram Mini App",
+  "description": "Фирменный каталог оптом и в розницу с мгновенной синхронизацией канала @muham7827",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
